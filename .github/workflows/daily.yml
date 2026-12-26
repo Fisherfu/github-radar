@@ -1,0 +1,53 @@
+name: Daily radar
+
+on:
+  schedule:
+    - cron: "0 23 * * *"   # 23:00 UTC = 07:00 Asia/Taipei. GitHub may start scheduled runs late.
+  workflow_dispatch:        # "Run workflow" button for a manual run
+
+permissions:
+  contents: write           # commit the report and the dedupe state back to the repo
+
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      TZ: Asia/Taipei       # so "today" in the report is the Taiwan date
+    services:
+      ollama:
+        image: ollama/ollama
+        ports:
+          - 11434:11434
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install
+        run: pip install .
+
+      - name: Pull the model
+        # If this fails the radar still runs, using keyword matching, and says so in the report.
+        continue-on-error: true
+        run: |
+          curl -sf http://localhost:11434/api/pull -d '{"model": "qwen3:4b-instruct", "stream": false}'
+
+      - name: Run and email
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}   # higher GitHub API limit on shared runners
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+        run: github-radar run --mail
+
+      - name: Save report and state
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f reports state 2>/dev/null || true
+          git diff --cached --quiet || git commit -m "Daily report $(date +%F)"
+          git push

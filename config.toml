@@ -1,0 +1,24 @@
+# GitHub Radar settings. Edit freely; the next run picks up the changes.
+
+[radar]
+# What you care about, in plain words. The LLM scores each candidate against these.
+interests = [
+  "AI agent 與 LLM 應用工具",
+  "開發者效率工具（CLI、IDE、自動化）",
+  "資料科學、機器學習與 MLOps",
+]
+# Used only when no LLM is available: a candidate matches if its name, description
+# or README contains one of these words.
+keywords = ["agent", "llm", "rag", "mcp", "ai", "model", "inference", "prompt",
+            "cli", "developer", "automation", "data", "ml", "machine learning"]
+new_repo_days = 7      # "new" means created within this many days
+shortlist = 12         # candidates read in depth (README + LLM) each day
+picks = 5              # items in the report
+dedupe_days = 7        # do not repeat a repo reported within this many days
+report_dir = "reports" # relative to this file
+
+[llm]
+backend = "ollama"     # "ollama" or "none"
+model = "qwen3:4b-instruct"
+url = "http://localhost:11434"
+timeout = 180
