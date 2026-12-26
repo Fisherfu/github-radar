@@ -92,8 +92,9 @@ def test_send_report_uses_starttls_like_stockalert(tmp_path, monkeypatch):
             calls.append(("send", from_addr, tuple(to_addrs)))
 
     monkeypatch.setattr(mailer.smtplib, "SMTP", FakeSMTP)
-    for k, v in {"SMTP_HOST": "smtp.gmail.com", "SMTP_PORT": "587", "SMTP_USER": "s@example.com",
-                 "SMTP_PASS": "app", "MAIL_TO": "a@example.com, b@example.com"}.items():
+    # values pasted into secrets often carry stray spaces or a trailing newline
+    for k, v in {"SMTP_HOST": " smtp.gmail.com\n", "SMTP_PORT": "587 ", "SMTP_USER": "s@example.com\n",
+                 "SMTP_PASS": " app ", "MAIL_TO": "a@example.com, b@example.com\n"}.items():
         monkeypatch.setenv(k, v)
     path = tmp_path / "r.md"
     path.write_text("# t", encoding="utf-8")

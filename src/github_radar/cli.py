@@ -11,6 +11,7 @@ import argparse
 import datetime as dt
 import os
 import smtplib
+import socket
 import sys
 import tomllib
 from pathlib import Path
@@ -105,7 +106,13 @@ def main(argv: list[str] | None = None) -> int:
 def send(path: Path) -> int:
     try:
         to = mailer.send_report(path)
-    except (OSError, RuntimeError, smtplib.SMTPException) as e:
+    except socket.gaierror as e:
+        print(f"寄信失敗：找不到寄信伺服器，請檢查 SMTP_HOST 是否為 smtp.gmail.com（{e}）")
+        return 1
+    except smtplib.SMTPAuthenticationError as e:
+        print(f"寄信失敗：帳號或密碼被拒，SMTP_PASS 要用 Gmail 應用程式密碼（{e}）")
+        return 1
+    except (OSError, RuntimeError, ValueError, smtplib.SMTPException) as e:
         print(f"寄信失敗：{e}")
         return 1
     print(f"已寄出 {path.name} 給 {to}")

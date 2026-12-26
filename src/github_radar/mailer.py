@@ -34,12 +34,17 @@ def load_env_file(path: Path) -> None:
         os.environ.setdefault(key.strip(), value.strip().strip('"').strip("'"))
 
 
+def _env(key: str) -> str:
+    """A setting with surrounding spaces and newlines removed (pasted secrets often carry them)."""
+    return (os.environ.get(key) or "").strip()
+
+
 def _password() -> str:
-    return os.environ.get("SMTP_PASS") or os.environ.get("SMTP_PASSWORD") or ""
+    return _env("SMTP_PASS") or _env("SMTP_PASSWORD")
 
 
 def missing_settings() -> list[str]:
-    return [k for k in REQUIRED if not (_password() if k == "SMTP_PASS" else os.environ.get(k))]
+    return [k for k in REQUIRED if not (_password() if k == "SMTP_PASS" else _env(k))]
 
 
 def _inline(text: str) -> str:
@@ -93,11 +98,11 @@ def send_report(report_path: Path) -> str:
         raise RuntimeError("缺少寄信設定：" + "、".join(missing))
     md = report_path.read_text(encoding="utf-8")
     first = md.splitlines()[0].lstrip("# ").strip() if md else report_path.stem
-    user = os.environ["SMTP_USER"]
-    to = [a.strip() for a in os.environ["MAIL_TO"].split(",") if a.strip()]
+    user = _env("SMTP_USER")
+    to = [a.strip() for a in _env("MAIL_TO").split(",") if a.strip()]
     msg = build_message(md, first, user, ", ".join(to))
-    host = os.environ.get("SMTP_HOST") or "smtp.gmail.com"
-    port = int(os.environ.get("SMTP_PORT") or "587")
+    host = _env("SMTP_HOST") or "smtp.gmail.com"
+    port = int(_env("SMTP_PORT") or "587")
     context = ssl.create_default_context()
     if port == 465:
         smtp = smtplib.SMTP_SSL(host, port, context=context, timeout=30)

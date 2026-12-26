@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "0 23 * * *"   # 23:00 UTC = 07:00 Asia/Taipei. GitHub may start scheduled runs late.
   workflow_dispatch:        # "Run workflow" button for a manual run
+    inputs:
+      mail_only:
+        description: "Only email the latest saved report (quick mail test)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write           # commit the report and the dedupe state back to the repo
@@ -30,6 +35,7 @@ jobs:
         run: pip install .
 
       - name: Pull the model
+        if: ${{ !inputs.mail_only }}
         # If this fails the radar still runs, using keyword matching, and says so in the report.
         continue-on-error: true
         run: |
@@ -44,7 +50,12 @@ jobs:
           SMTP_USER: ${{ secrets.SMTP_USER }}
           SMTP_PASS: ${{ secrets.SMTP_PASS }}
           MAIL_TO: ${{ secrets.MAIL_TO }}
-        run: github-radar run --mail
+        run: |
+          if [ "${{ inputs.mail_only }}" = "true" ]; then
+            github-radar mail
+          else
+            github-radar run --mail
+          fi
 
       - name: Save report and state
         if: always()
