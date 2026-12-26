@@ -24,8 +24,9 @@ powershell -ExecutionPolicy Bypass -File scripts\register_task.ps1 -Time 07:00
 
 ## 寄信
 
-把 `.env.example` 複製成 `.env`，填入寄件的 Gmail 和它的應用程式密碼（不是登入密碼，
-在 https://myaccount.google.com/apppasswords 建立，帳號要先開兩步驟驗證）。`.env` 不會進 git。
+設定和 StockAlert 相同。把 `.env.example` 複製成 `.env`，填入寄件的 Gmail 和它的應用程式密碼
+（不是登入密碼，在 https://myaccount.google.com/apppasswords 建立，帳號要先開兩步驟驗證）。
+`.env` 不會進 git。`SMTP_PORT` 是 465 走 SSL，其他走 STARTTLS。
 
 ```powershell
 .venv\Scripts\github-radar mail        # 寄出最新一份日報
@@ -36,8 +37,8 @@ powershell -ExecutionPolicy Bypass -File scripts\register_task.ps1 -Time 07:00
 
 `.github/workflows/daily.yml` 每天 07:00（台灣時間）在 GitHub 的機器上跑，電腦不用開。
 它在 Actions 裡啟動 Ollama 容器、下載同一個模型、產生日報、寄信，再把日報和去重紀錄 commit 回倉庫。
-需要在倉庫的 Settings → Secrets and variables → Actions 加三個 secret：
-`SMTP_USER`、`SMTP_PASSWORD`、`MAIL_TO`。在 Actions 頁面按「Run workflow」可以手動跑一次。
+需要在倉庫的 Settings → Secrets and variables → Actions 加五個 secret，名稱和值都和 StockAlert 相同：
+`SMTP_HOST`、`SMTP_PORT`、`SMTP_USER`、`SMTP_PASS`、`MAIL_TO`。在 Actions 頁面按「Run workflow」可以手動跑一次。
 GitHub 的排程可能延遲幾分鐘到半小時以上。Actions 機器只有 CPU，LLM 步驟會比你的電腦慢。
 
 ## 設定（config.toml）

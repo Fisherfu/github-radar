@@ -30,12 +30,12 @@ def test_send_report_refuses_without_settings(tmp_path, monkeypatch):
     try:
         mailer.send_report(path)
     except RuntimeError as e:
-        assert "SMTP_PASSWORD" in str(e)
+        assert "SMTP_PASS" in str(e)
     else:
         raise AssertionError("expected RuntimeError")
 
 
-def test_send_report_uses_smtp(tmp_path, monkeypatch):
+def test_send_report_uses_ssl_on_465(tmp_path, monkeypatch):
     sent = {}
 
     class FakeSMTP:
@@ -51,16 +51,52 @@ def test_send_report_uses_smtp(tmp_path, monkeypatch):
         def login(self, user, password):
             sent["login"] = user
 
-        def send_message(self, msg):
+        def send_message(self, msg, from_addr=None, to_addrs=None):
             sent["subject"] = msg["Subject"]
             sent["to"] = msg["To"]
 
     monkeypatch.setattr(mailer.smtplib, "SMTP_SSL", FakeSMTP)
     monkeypatch.setenv("SMTP_USER", "s@example.com")
-    monkeypatch.setenv("SMTP_PASSWORD", "pw")
+    monkeypatch.setenv("SMTP_PASSWORD", "pw")  # old name still accepted
+    monkeypatch.delenv("SMTP_PASS", raising=False)
+    monkeypatch.setenv("SMTP_PORT", "465")
+    monkeypatch.delenv("SMTP_HOST", raising=False)
     monkeypatch.setenv("MAIL_TO", "t@example.com")
     path = tmp_path / "r.md"
     path.write_text("# GitHub 每日雷達 · 2026-12-26\n- x", encoding="utf-8")
     assert mailer.send_report(path) == "t@example.com"
     assert sent == {"host": ("smtp.gmail.com", 465), "login": "s@example.com",
                     "subject": "GitHub 每日雷達 · 2026-12-26", "to": "t@example.com"}
+
+
+def test_send_report_uses_starttls_like_stockalert(tmp_path, monkeypatch):
+    calls = []
+
+    class FakeSMTP:
+        def __init__(self, host, port, timeout=None):
+            calls.append(("connect", host, port))
+
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *a):
+            return False
+
+        def starttls(self, context=None):
+            calls.append(("starttls",))
+
+        def login(self, user, password):
+            calls.append(("login", user, password))
+
+        def send_message(self, msg, from_addr=None, to_addrs=None):
+            calls.append(("send", from_addr, tuple(to_addrs)))
+
+    monkeypatch.setattr(mailer.smtplib, "SMTP", FakeSMTP)
+    for k, v in {"SMTP_HOST": "smtp.gmail.com", "SMTP_PORT": "587", "SMTP_USER": "s@example.com",
+                 "SMTP_PASS": "app", "MAIL_TO": "a@example.com, b@example.com"}.items():
+        monkeypatch.setenv(k, v)
+    path = tmp_path / "r.md"
+    path.write_text("# t", encoding="utf-8")
+    assert mailer.send_report(path) == "a@example.com, b@example.com"
+    assert calls == [("connect", "smtp.gmail.com", 587), ("starttls",), ("login", "s@example.com", "app"),
+                     ("send", "s@example.com", ("a@example.com", "b@example.com"))]

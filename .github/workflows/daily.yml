@@ -38,8 +38,10 @@ jobs:
       - name: Run and email
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}   # higher GitHub API limit on shared runners
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}   # same five secrets as StockAlert
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
           SMTP_USER: ${{ secrets.SMTP_USER }}
-          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
           MAIL_TO: ${{ secrets.MAIL_TO }}
         run: github-radar run --mail
 

@@ -1,12 +1,12 @@
 """Email a report through SMTP (Gmail by default).
 
-Settings come from environment variables, or from a local `.env` file next to
-config.toml (never committed):
-  SMTP_USER      sender address, e.g. you@gmail.com
-  SMTP_PASSWORD  a Gmail app password (not the account password)
-  MAIL_TO        recipient(s), comma separated
+Uses the same settings as the owner's StockAlert project, from environment
+variables or a local `.env` file next to config.toml (never committed):
   SMTP_HOST      default smtp.gmail.com
-  SMTP_PORT      default 465 (SSL)
+  SMTP_PORT      465 uses SSL, anything else STARTTLS; default 587
+  SMTP_USER      sender address, e.g. you@gmail.com
+  SMTP_PASS      a Gmail app password, not the account password (SMTP_PASSWORD also accepted)
+  MAIL_TO        recipient(s), comma separated
 """
 
 from __future__ import annotations
@@ -19,7 +19,7 @@ import ssl
 from email.message import EmailMessage
 from pathlib import Path
 
-REQUIRED = ("SMTP_USER", "SMTP_PASSWORD", "MAIL_TO")
+REQUIRED = ("SMTP_USER", "SMTP_PASS", "MAIL_TO")
 
 
 def load_env_file(path: Path) -> None:
@@ -34,8 +34,12 @@ def load_env_file(path: Path) -> None:
         os.environ.setdefault(key.strip(), value.strip().strip('"').strip("'"))
 
 
+def _password() -> str:
+    return os.environ.get("SMTP_PASS") or os.environ.get("SMTP_PASSWORD") or ""
+
+
 def missing_settings() -> list[str]:
-    return [k for k in REQUIRED if not os.environ.get(k)]
+    return [k for k in REQUIRED if not (_password() if k == "SMTP_PASS" else os.environ.get(k))]
 
 
 def _inline(text: str) -> str:
@@ -89,11 +93,18 @@ def send_report(report_path: Path) -> str:
         raise RuntimeError("缺少寄信設定：" + "、".join(missing))
     md = report_path.read_text(encoding="utf-8")
     first = md.splitlines()[0].lstrip("# ").strip() if md else report_path.stem
-    to = os.environ["MAIL_TO"]
-    msg = build_message(md, first, os.environ["SMTP_USER"], to)
-    host = os.environ.get("SMTP_HOST", "smtp.gmail.com")
-    port = int(os.environ.get("SMTP_PORT", "465"))
-    with smtplib.SMTP_SSL(host, port, context=ssl.create_default_context(), timeout=30) as smtp:
-        smtp.login(os.environ["SMTP_USER"], os.environ["SMTP_PASSWORD"])
-        smtp.send_message(msg)
-    return to
+    user = os.environ["SMTP_USER"]
+    to = [a.strip() for a in os.environ["MAIL_TO"].split(",") if a.strip()]
+    msg = build_message(md, first, user, ", ".join(to))
+    host = os.environ.get("SMTP_HOST") or "smtp.gmail.com"
+    port = int(os.environ.get("SMTP_PORT") or "587")
+    context = ssl.create_default_context()
+    if port == 465:
+        smtp = smtplib.SMTP_SSL(host, port, context=context, timeout=30)
+    else:
+        smtp = smtplib.SMTP(host, port, timeout=30)
+        smtp.starttls(context=context)
+    with smtp:
+        smtp.login(user, _password())
+        smtp.send_message(msg, from_addr=user, to_addrs=to)
+    return ", ".join(to)
