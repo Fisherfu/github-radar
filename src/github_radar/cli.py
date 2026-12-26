@@ -19,7 +19,13 @@ from . import agent, mailer, report
 from .github import GitHub
 from .llm import Ollama
 
-DEFAULT_CONFIG = Path(__file__).resolve().parents[2] / "config.toml"
+SOURCE_CONFIG = Path(__file__).resolve().parents[2] / "config.toml"
+
+
+def default_config() -> Path:
+    """config.toml in the current folder, else the one in the source tree (editable install)."""
+    here = Path.cwd() / "config.toml"
+    return here if here.exists() else SOURCE_CONFIG
 
 
 def load_config(path: Path) -> tuple[agent.Config, dict]:
@@ -54,10 +60,11 @@ def main(argv: list[str] | None = None) -> int:
         stream.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser(prog="github-radar")
     ap.add_argument("command", choices=["run", "mail", "check"])
-    ap.add_argument("--config", type=Path, default=DEFAULT_CONFIG)
+    ap.add_argument("--config", type=Path, default=None, help="default: ./config.toml")
     ap.add_argument("--no-llm", action="store_true", help="use keyword matching instead of the LLM")
     ap.add_argument("--mail", action="store_true", help="email the report after writing it")
     args = ap.parse_args(argv)
+    args.config = args.config or default_config()
 
     cfg, llm_cfg = load_config(args.config)
     mailer.load_env_file(args.config.parent / ".env")

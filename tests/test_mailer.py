@@ -100,3 +100,12 @@ def test_send_report_uses_starttls_like_stockalert(tmp_path, monkeypatch):
     assert mailer.send_report(path) == "a@example.com, b@example.com"
     assert calls == [("connect", "smtp.gmail.com", 587), ("starttls",), ("login", "s@example.com", "app"),
                      ("send", "s@example.com", ("a@example.com", "b@example.com"))]
+
+
+def test_default_config_prefers_current_folder(tmp_path, monkeypatch):
+    from github_radar import cli
+
+    monkeypatch.chdir(tmp_path)
+    assert cli.default_config() == cli.SOURCE_CONFIG  # nothing here: fall back to the source tree
+    (tmp_path / "config.toml").write_text("", encoding="utf-8")
+    assert cli.default_config() == tmp_path / "config.toml"

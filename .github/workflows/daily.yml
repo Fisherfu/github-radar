@@ -20,9 +20,9 @@ jobs:
         ports:
           - 11434:11434
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
 
@@ -34,6 +34,7 @@ jobs:
         continue-on-error: true
         run: |
           curl -sf http://localhost:11434/api/pull -d '{"model": "qwen3:4b-instruct", "stream": false}'
+          echo; curl -s http://localhost:11434/api/tags
 
       - name: Run and email
         env:
