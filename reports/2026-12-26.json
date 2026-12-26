@@ -1,0 +1,411 @@
+{
+ "date": "2026-12-26",
+ "llm": "ollama/qwen3:4b-instruct",
+ "n_candidates": 64,
+ "errors": [],
+ "picks": [
+  {
+   "repo": "yetone/alma",
+   "url": "https://github.com/yetone/alma",
+   "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+   "language": "Go",
+   "stars": 5547,
+   "forks": 891,
+   "open_issues": 286,
+   "license": "MIT",
+   "created": "2026-12-24",
+   "pushed": "2026-12-26",
+   "archived": false,
+   "topics": [],
+   "sources": [
+    "7 天內新建"
+   ],
+   "relevance": 3,
+   "category": "AI agent 工具",
+   "what": "讓你用圖形介面管理多個 AI 副代理，並在不同裝置間同步對話",
+   "why": "讀者可直接用它管理 AI 代理，並在手機或電腦上即時互動",
+   "momentum": 2773.5,
+   "good": [
+    "授權 MIT",
+    "最近有更新"
+   ],
+   "warn": [
+    "才建立 2 天，還沒經過時間考驗"
+   ]
+  },
+  {
+   "repo": "ccch1mneyyy/dsh-Go",
+   "url": "https://github.com/ccch1mneyyy/dsh-Go",
+   "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+   "language": "Dart",
+   "stars": 78621,
+   "stars_gained": 2375,
+   "sources": [
+    "今日熱門"
+   ],
+   "forks": 3276,
+   "open_issues": 2186,
+   "license": "AGPL-3.0",
+   "created": "2026-10-25",
+   "pushed": "2026-12-24",
+   "archived": false,
+   "topics": [
+    "ai-agent",
+    "android",
+    "android-app",
+    "coding-agent",
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "dsh-tui",
+    "flutter",
+    "llm"
+   ],
+   "relevance": 3,
+   "category": "AI agent 應用",
+   "what": "讓你把 AI 程式碼助手帶到手機上，隨時使用。",
+   "why": "讀者可直接在手機上運行 AI 程式碼助手，無需電腦，即時輔助寫碼。",
+   "momentum": 2375.0,
+   "good": [
+    "授權 AGPL-3.0",
+    "最近有更新"
+   ],
+   "warn": []
+  },
+  {
+   "repo": "pingdotgg/t3code",
+   "url": "https://github.com/pingdotgg/t3code",
+   "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+   "language": "TypeScript",
+   "stars": 112653,
+   "stars_gained": 1281,
+   "sources": [
+    "今日熱門"
+   ],
+   "forks": 18543,
+   "open_issues": 2840,
+   "license": "MIT",
+   "created": "2026-02-08",
+   "pushed": "2026-12-26",
+   "archived": false,
+   "topics": [
+    "agent-orchestration",
+    "agents",
+    "ai",
+    "chatgpt",
+    "claude",
+    "claude-code",
+    "code",
+    "vibe-coding"
+   ],
+   "relevance": 3,
+   "category": "AI agent 控制工具",
+   "what": "讓用戶從手機或電腦統一控制多種 AI 程式碼代理",
+   "why": "讀者可直接用 T3 Code 控制 Claude Code、Codex 等 AI 代理，快速執行程式碼任務",
+   "momentum": 1281.0,
+   "good": [
+    "授權 MIT",
+    "最近有更新"
+   ],
+   "warn": []
+  },
+  {
+   "repo": "Symbolia-Assurance/hybrid-cls-v2",
+   "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
+   "description": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
+   "language": "Python",
+   "stars": 972,
+   "forks": 91,
+   "open_issues": 3,
+   "license": "NOASSERTION",
+   "created": "2026-12-25",
+   "pushed": "2026-12-26",
+   "archived": false,
+   "topics": [],
+   "sources": [
+    "7 天內新建"
+   ],
+   "relevance": 3,
+   "category": "機器學習應用",
+   "what": "讓長上下文的語言模型更高效地處理大量資料",
+   "why": "幫助讀者在使用大模型時減少記憶體消耗，提升運作效率",
+   "momentum": 972.0,
+   "good": [
+    "最近有更新"
+   ],
+   "warn": [
+    "沒有標準授權條款，商用前要確認",
+    "才建立 1 天，還沒經過時間考驗"
+   ]
+  },
+  {
+   "repo": "google-gemini/demolab",
+   "url": "https://github.com/google-gemini/demolab",
+   "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+   "language": "JavaScript",
+   "stars": 10397,
+   "stars_gained": 870,
+   "sources": [
+    "今日熱門"
+   ],
+   "forks": 645,
+   "open_issues": 12,
+   "license": "Apache-2.0",
+   "created": "2026-10-20",
+   "pushed": "2026-12-24",
+   "archived": false,
+   "topics": [],
+   "relevance": 3,
+   "category": "AI agent 與 LLM 應用工具",
+   "what": "提供讓 AI 代理執行深度研究與前端設計的輕量技能模組",
+   "why": "讀者可直接使用這些技能讓 AI 更高效完成研究與設計任務",
+   "momentum": 870.0,
+   "good": [
+    "授權 Apache-2.0",
+    "最近有更新"
+   ],
+   "warn": []
+  }
+ ],
+ "others": [
+  {
+   "repo": "kalil0321/reverse-api-engineer",
+   "url": "https://github.com/kalil0321/reverse-api-engineer",
+   "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+   "language": "Python",
+   "stars": 11958,
+   "stars_gained": 1504,
+   "sources": [
+    "今日熱門"
+   ],
+   "forks": 1103,
+   "open_issues": 22,
+   "license": "MIT",
+   "created": "2025-12-23",
+   "pushed": "2026-12-25",
+   "archived": false,
+   "topics": [],
+   "relevance": 2,
+   "category": "AI agent 與 LLM 應用工具",
+   "what": "將網站轉換為類型正確的 API 客戶端",
+   "why": "讀者可讓 AI agent 自動瀏覽網站並生成可用的 API 客戶端，提升開發效率",
+   "momentum": 1504.0,
+   "good": [
+    "授權 MIT",
+    "最近有更新"
+   ],
+   "warn": []
+  },
+  {
+   "repo": "21ar/open-ui",
+   "url": "https://github.com/21ar/open-ui",
+   "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+   "language": "Python",
+   "stars": 4775,
+   "forks": 487,
+   "open_issues": 4,
+   "license": null,
+   "created": "2026-12-21",
+   "pushed": "2026-12-24",
+   "archived": false,
+   "topics": [],
+   "sources": [
+    "7 天內新建"
+   ],
+   "relevance": 2,
+   "category": "UI 設計資源",
+   "what": "提供 500+ 應用程式的真實介面互動範例",
+   "why": "幫助開發者學習常見 UI 運動模式，提升設計一致性與使用者體驗",
+   "momentum": 955.0,
+   "good": [
+    "最近有更新"
+   ],
+   "warn": [
+    "沒有標準授權條款，商用前要確認",
+    "才建立 5 天，還沒經過時間考驗"
+   ]
+  },
+  {
+   "repo": "context-dot-dev/blood-browser",
+   "url": "https://github.com/context-dot-dev/blood-browser",
+   "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+   "language": "JavaScript",
+   "stars": 832,
+   "forks": 41,
+   "open_issues": 29,
+   "license": "MIT",
+   "created": "2026-12-25",
+   "pushed": "2026-12-26",
+   "archived": false,
+   "topics": [
+    "automation",
+    "blood",
+    "browser",
+    "cdp",
+    "headless-browser",
+    "mcp",
+    "playwright",
+    "puppeteer",
+    "selenium",
+    "web-scraping"
+   ],
+   "sources": [
+    "7 天內新建"
+   ],
+   "relevance": 2,
+   "category": "瀏覽器自動化",
+   "what": "一個用 Blood 語言寫成的無頭瀏覽器，整合多種自動化工具。",
+   "why": "可用於網頁抓取與自動化任務，提升開發者執行腳本的效率。",
+   "momentum": 832.0,
+   "good": [
+    "授權 MIT",
+    "最近有更新"
+   ],
+   "warn": [
+    "才建立 1 天，還沒經過時間考驗"
+   ]
+  },
+  {
+   "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+   "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+   "language": "Python",
+   "stars": 172142,
+   "stars_gained": 1962,
+   "sources": [
+    "今日熱門"
+   ],
+   "forks": 17905,
+   "open_issues": 190,
+   "license": "MIT",
+   "created": "2025-11-30",
+   "pushed": "2026-12-26",
+   "archived": false,
+   "topics": [
+    "ai-skills",
+    "antigravity",
+    "claude",
+    "claude-code",
+    "codex",
+    "command-line",
+    "copilot",
+    "cursor-ai",
+    "html5",
+    "kiro",
+    "landing-page",
+    "mobile-ui",
+    "qoder",
+    "react",
+    "tailwindcss",
+    "trae",
+    "ui-design",
+    "uikit",
+    "windsurf-ai"
+   ],
+   "relevance": 1,
+   "category": "UI/UX 設計工具",
+   "what": "提供多平台專業介面設計的AI能力",
+   "why": "幫助設計更美觀的介面，但非直接用於AI agent或開發效率",
+   "momentum": 1962.0,
+   "good": [
+    "授權 MIT",
+    "最近有更新"
+   ],
+   "warn": []
+  },
+  {
+   "repo": "adaptyteam/paywall-expert",
+   "url": "https://github.com/adaptyteam/paywall-expert",
+   "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+   "language": "Python",
+   "stars": 1206,
+   "forks": 73,
+   "open_issues": 1,
+   "license": "MIT",
+   "created": "2026-12-24",
+   "pushed": "2026-12-24",
+   "archived": false,
+   "topics": [
+    "claude-code",
+    "claude-skills",
+    "paywall",
+    "pricing",
+    "subscriptions"
+   ],
+   "sources": [
+    "7 天內新建"
+   ],
+   "relevance": 1,
+   "category": "決策輔助工具",
+   "what": "根據數據幫應用程式決定是否調整付費牆價格",
+   "why": "能協助評估價格變動對收入的影響，避免因誤判導致損失",
+   "momentum": 603.0,
+   "good": [
+    "授權 MIT",
+    "最近有更新"
+   ],
+   "warn": [
+    "才建立 2 天，還沒經過時間考驗"
+   ]
+  },
+  {
+   "repo": "fursonek/smooth",
+   "url": "https://github.com/fursonek/smooth",
+   "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+   "language": "Rust",
+   "stars": 3893,
+   "forks": 340,
+   "open_issues": 355,
+   "license": "GPL-3.0",
+   "created": "2026-12-24",
+   "pushed": "2026-12-25",
+   "archived": false,
+   "topics": [],
+   "sources": [
+    "7 天內新建"
+   ],
+   "relevance": 0,
+   "category": "桌面環境工具",
+   "what": "Windows 11 的任務欄替代程式，以 Rust 寫成",
+   "why": "無關讀者關心的 AI agent、開發者工具或資料科學方向",
+   "momentum": 1946.5,
+   "good": [
+    "授權 GPL-3.0",
+    "最近有更新"
+   ],
+   "warn": [
+    "才建立 2 天，還沒經過時間考驗"
+   ]
+  },
+  {
+   "repo": "anomalyco/bloodshot",
+   "url": "https://github.com/anomalyco/bloodshot",
+   "description": "A code-first film studio written in Blood",
+   "language": "C",
+   "stars": 1045,
+   "forks": 32,
+   "open_issues": 25,
+   "license": "MIT",
+   "created": "2026-12-25",
+   "pushed": "2026-12-26",
+   "archived": false,
+   "topics": [],
+   "sources": [
+    "7 天內新建"
+   ],
+   "relevance": 0,
+   "category": "3D 動畫製作工具",
+   "what": "用程式語言製作電影的全流程工具，包含建模、渲染與編輯。",
+   "why": "與讀者關心的 AI agent 或開發者工具無關。",
+   "momentum": 1045.0,
+   "good": [
+    "授權 MIT",
+    "最近有更新"
+   ],
+   "warn": [
+    "才建立 1 天，還沒經過時間考驗"
+   ]
+  }
+ ]
+}
