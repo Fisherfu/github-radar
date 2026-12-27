@@ -1,0 +1,443 @@
+{
+ "date": "2026-12-27",
+ "llm": "ollama/qwen3:4b-instruct",
+ "n_candidates": 65,
+ "errors": [],
+ "picks": [
+  {
+   "repo": "future-agi/future-agi",
+   "url": "https://github.com/future-agi/future-agi",
+   "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+   "language": "Python",
+   "stars": 6520,
+   "stars_gained": 906,
+   "sources": [
+    "今日熱門"
+   ],
+   "forks": 802,
+   "open_issues": 1229,
+   "license": "Apache-2.0",
+   "created": "2026-04-23",
+   "pushed": "2026-12-27",
+   "archived": false,
+   "topics": [
+    "agent-evaluation",
+    "ai-agents",
+    "ai-evals",
+    "ai-gateway",
+    "ai-observability",
+    "evals",
+    "evaluation-framework",
+    "guardrails",
+    "hallucination-detection",
+    "llm-evaluation",
+    "llm-observability",
+    "llm-tracing",
+    "llmops",
+    "model-evaluation",
+    "observability",
+    "opentelemetry",
+    "rag-evaluation",
+    "simulation",
+    "telemetry",
+    "tracing"
+   ],
+   "relevance": 3,
+   "category": "AI agent 應用工具",
+   "what": "提供 AI 代理的追蹤、評估與自我優化平台",
+   "why": "讀者可立即用於監控與改善 AI 代理行為，提升效能與穩定性",
+   "momentum": 906.0,
+   "good": [
+    "授權 Apache-2.0",
+    "最近有更新"
+   ],
+   "warn": []
+  },
+  {
+   "repo": "thesysdev/openui",
+   "url": "https://github.com/thesysdev/openui",
+   "description": "The Open Standard for Generative UI",
+   "language": "TypeScript",
+   "stars": 26869,
+   "stars_gained": 938,
+   "sources": [
+    "今日熱門"
+   ],
+   "forks": 1752,
+   "open_issues": 326,
+   "license": "MIT",
+   "created": "2024-12-02",
+   "pushed": "2026-12-26",
+   "archived": false,
+   "topics": [
+    "ag-ui",
+    "agent",
+    "agents",
+    "ai",
+    "generative-ui",
+    "javascript",
+    "langchain",
+    "llm",
+    "mastra",
+    "react"
+   ],
+   "relevance": 2,
+   "category": "AI UI 框架",
+   "what": "一種用於生成式介面的開源框架，支援流式輸出與多框架整合。",
+   "why": "讓 AI 能直接生成互動介面，開發者可快速建置動態 UI 應用。",
+   "momentum": 938.0,
+   "good": [
+    "授權 MIT",
+    "最近有更新"
+   ],
+   "warn": []
+  }
+ ],
+ "others": [
+  {
+   "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+   "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+   "language": "Python",
+   "stars": 173063,
+   "stars_gained": 1299,
+   "sources": [
+    "今日熱門"
+   ],
+   "forks": 17956,
+   "open_issues": 206,
+   "license": "MIT",
+   "created": "2025-11-30",
+   "pushed": "2026-12-26",
+   "archived": false,
+   "topics": [
+    "ai-skills",
+    "antigravity",
+    "claude",
+    "claude-code",
+    "codex",
+    "command-line",
+    "copilot",
+    "cursor-ai",
+    "html5",
+    "kiro",
+    "landing-page",
+    "mobile-ui",
+    "qoder",
+    "react",
+    "tailwindcss",
+    "trae",
+    "ui-design",
+    "uikit",
+    "windsurf-ai"
+   ],
+   "relevance": 1,
+   "category": "UI/UX 設計工具",
+   "what": "提供多平台專業介面與使用者體驗的設計智能。",
+   "why": "幫助開發者快速生成設計風格，提升產品視覺品質。",
+   "momentum": 1299.0,
+   "good": [
+    "授權 MIT",
+    "最近有更新"
+   ],
+   "warn": []
+  },
+  {
+   "repo": "Thysrael/Horizon",
+   "url": "https://github.com/Thysrael/Horizon",
+   "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+   "language": "Python",
+   "stars": 19706,
+   "stars_gained": 1276,
+   "sources": [
+    "今日熱門"
+   ],
+   "forks": 2717,
+   "open_issues": 25,
+   "license": "MIT",
+   "created": "2026-02-20",
+   "pushed": "2026-12-27",
+   "archived": false,
+   "topics": [
+    "aggregator",
+    "feishu-bot",
+    "llm",
+    "mcp",
+    "news",
+    "openclaw",
+    "personal-assistant",
+    "python",
+    "webhook"
+   ],
+   "relevance": 1,
+   "category": "新聞聚合",
+   "what": "用 AI 結合新聞來源，自動生成每日新聞摘要",
+   "why": "讀者可獲取每日精選新聞，節省資訊搜尋時間",
+   "momentum": 1276.0,
+   "good": [
+    "授權 MIT",
+    "最近有更新"
+   ],
+   "warn": []
+  },
+  {
+   "repo": "21ar/open-ui",
+   "url": "https://github.com/21ar/open-ui",
+   "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+   "language": "Python",
+   "stars": 4998,
+   "forks": 504,
+   "open_issues": 4,
+   "license": null,
+   "created": "2026-12-21",
+   "pushed": "2026-12-24",
+   "archived": false,
+   "topics": [],
+   "sources": [
+    "7 天內新建"
+   ],
+   "relevance": 1,
+   "category": "UI 設計資源",
+   "what": "提供真實應用程式的互動模式與設計指南",
+   "why": "幫助設計者學習常見 UI 行為，但非 AI agent 或開發工具",
+   "momentum": 833.0,
+   "good": [
+    "最近有更新"
+   ],
+   "warn": [
+    "沒有標準授權條款，商用前要確認",
+    "才建立 6 天，還沒經過時間考驗"
+   ]
+  },
+  {
+   "repo": "arezoumarita2-spec/ai-image-video-generators-no-filter",
+   "url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
+   "description": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com",
+   "language": null,
+   "stars": 2141,
+   "forks": 4,
+   "open_issues": 0,
+   "license": null,
+   "created": "2026-12-24",
+   "pushed": "2026-12-24",
+   "archived": false,
+   "topics": [
+    "uncensored-ai-image-video-generator"
+   ],
+   "sources": [
+    "7 天內新建"
+   ],
+   "relevance": 1,
+   "category": "AI 圖像與影片生成工具比較",
+   "what": "提供AI圖像與影片生成工具的品質與成本對比表",
+   "why": "讀者可參考工具表現與成本，選擇適合的AI生成服務",
+   "momentum": 713.7,
+   "good": [
+    "最近有更新"
+   ],
+   "warn": [
+    "沒有標準授權條款，商用前要確認",
+    "才建立 3 天，還沒經過時間考驗",
+    "星數很多但 fork 很少，留意刷星"
+   ]
+  },
+  {
+   "repo": "0x0funky/agent-sprite-forge",
+   "url": "https://github.com/0x0funky/agent-sprite-forge",
+   "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+   "language": "Python",
+   "stars": 8093,
+   "stars_gained": 512,
+   "sources": [
+    "今日熱門"
+   ],
+   "forks": 772,
+   "open_issues": 18,
+   "license": "MIT",
+   "created": "2026-04-23",
+   "pushed": "2026-12-26",
+   "archived": false,
+   "topics": [
+    "agent-skills",
+    "antigravity",
+    "claude-code",
+    "codex",
+    "gemini",
+    "grok",
+    "grok-build",
+    "pixel-art",
+    "sprite-generator"
+   ],
+   "relevance": 1,
+   "category": "AI 圖像生成",
+   "what": "根據描述生成 2D 遊戲角色與場景圖像",
+   "why": "讀者可觀察 AI 創作圖像的潛力，但非直接用於開發或機器學習任務",
+   "momentum": 512.0,
+   "good": [
+    "授權 MIT",
+    "最近有更新"
+   ],
+   "warn": []
+  },
+  {
+   "repo": "fursonek/smooth",
+   "url": "https://github.com/fursonek/smooth",
+   "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+   "language": "Rust",
+   "stars": 6399,
+   "forks": 634,
+   "open_issues": 601,
+   "license": "GPL-3.0",
+   "created": "2026-12-24",
+   "pushed": "2026-12-26",
+   "archived": false,
+   "topics": [],
+   "sources": [
+    "7 天內新建"
+   ],
+   "relevance": 0,
+   "category": "桌面環境工具",
+   "what": "Windows 11 的任務欄替代程式，具視覺互動功能",
+   "why": "無關讀者關心的 AI agent 或開發者效率工具方向",
+   "momentum": 2133.0,
+   "good": [
+    "授權 GPL-3.0",
+    "最近有更新"
+   ],
+   "warn": [
+    "才建立 3 天，還沒經過時間考驗"
+   ]
+  },
+  {
+   "repo": "anomalyco/bloodshot",
+   "url": "https://github.com/anomalyco/bloodshot",
+   "description": "A code-first film studio written in Blood",
+   "language": "C",
+   "stars": 3060,
+   "forks": 129,
+   "open_issues": 30,
+   "license": "MIT",
+   "created": "2026-12-25",
+   "pushed": "2026-12-27",
+   "archived": false,
+   "topics": [],
+   "sources": [
+    "7 天內新建"
+   ],
+   "relevance": 0,
+   "category": "3D 動畫軟體",
+   "what": "用程式語言製作電影的全功能動畫工具",
+   "why": "無關讀者關心的 AI agent 或開發者效率工具方向",
+   "momentum": 1530.0,
+   "good": [
+    "授權 MIT",
+    "最近有更新"
+   ],
+   "warn": [
+    "才建立 2 天，還沒經過時間考驗"
+   ]
+  },
+  {
+   "repo": "RxinnotRstar/Rxinns-video-museum",
+   "url": "https://github.com/RxinnotRstar/Rxinns-video-museum",
+   "description": "收录某些奇怪的视频。",
+   "language": "JavaScript",
+   "stars": 6351,
+   "stars_gained": 930,
+   "sources": [
+    "今日熱門"
+   ],
+   "forks": 391,
+   "open_issues": 20,
+   "license": null,
+   "created": "2021-05-20",
+   "pushed": "2026-12-26",
+   "archived": false,
+   "topics": [
+    "bilibili",
+    "collection",
+    "video"
+   ],
+   "relevance": 0,
+   "category": "视频收藏",
+   "what": "收藏并展示一些网络上的旧视频片段",
+   "why": "與讀者關心的AI、開發工具或資料科學無關",
+   "momentum": 930.0,
+   "good": [
+    "最近有更新"
+   ],
+   "warn": [
+    "沒有標準授權條款，商用前要確認"
+   ]
+  },
+  {
+   "repo": "ThornMinister31/Lossless-Scaling-Desktop",
+   "url": "https://github.com/ThornMinister31/Lossless-Scaling-Desktop",
+   "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+   "language": "HTML",
+   "stars": 627,
+   "forks": 0,
+   "open_issues": 0,
+   "license": null,
+   "created": "2026-12-26",
+   "pushed": "2026-12-26",
+   "archived": false,
+   "topics": [
+    "lossless-scal-download",
+    "lossless-scaling-3-dlss4-unl-2026",
+    "lossless-scaling-git-version",
+    "lossless-scaling-patched"
+   ],
+   "sources": [
+    "7 天內新建"
+   ],
+   "relevance": 0,
+   "category": "影像處理工具",
+   "what": "用於無品質損失縮放圖片與影片的工具",
+   "why": "無關讀者關心的 AI agent、開發者效率或資料科學方向",
+   "momentum": 627.0,
+   "good": [
+    "最近有更新"
+   ],
+   "warn": [
+    "沒有標準授權條款，商用前要確認",
+    "才建立 1 天，還沒經過時間考驗"
+   ]
+  },
+  {
+   "repo": "everettjf/PocketNT",
+   "url": "https://github.com/everettjf/PocketNT",
+   "description": "A user-mode NT kernel that runs Windows on ARM64 programs natively on Android: no VM, no translation, no JIT.",
+   "language": "C++",
+   "stars": 624,
+   "forks": 44,
+   "open_issues": 71,
+   "license": "GPL-3.0",
+   "created": "2026-12-26",
+   "pushed": "2026-12-27",
+   "archived": false,
+   "topics": [
+    "android",
+    "arm64",
+    "compatibility-layer",
+    "nt-kernel",
+    "windows-on-arm"
+   ],
+   "sources": [
+    "7 天內新建"
+   ],
+   "relevance": 0,
+   "category": "系統兼容層",
+   "what": "讓 Windows 程式直接在 Android 上運行",
+   "why": "無關讀者關心的 AI agent、開發者工具或資料科學領域",
+   "momentum": 624.0,
+   "good": [
+    "授權 GPL-3.0",
+    "最近有更新"
+   ],
+   "warn": [
+    "才建立 1 天，還沒經過時間考驗"
+   ]
+  }
+ ]
+}
