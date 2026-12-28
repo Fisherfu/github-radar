@@ -1,0 +1,460 @@
+{
+ "date": "2026-12-28",
+ "llm": "ollama/qwen3:4b-instruct",
+ "n_candidates": 63,
+ "errors": [],
+ "picks": [
+  {
+   "repo": "Panniantong/Agent-Reach",
+   "url": "https://github.com/Panniantong/Agent-Reach",
+   "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+   "language": "Python",
+   "stars": 126968,
+   "stars_gained": 1913,
+   "sources": [
+    "今日熱門"
+   ],
+   "forks": 11489,
+   "open_issues": 293,
+   "license": "MIT",
+   "created": "2026-02-24",
+   "pushed": "2026-12-24",
+   "archived": false,
+   "topics": [
+    "agent-infrastructure",
+    "ai-agent",
+    "ai-search",
+    "automation",
+    "bilibili",
+    "claude-code",
+    "cli",
+    "cursor",
+    "free-api",
+    "llm-tools",
+    "mcp",
+    "python",
+    "reddit-scraper",
+    "twitter-scraper",
+    "web-scraper",
+    "xiaohongshu",
+    "youtube-transcript"
+   ],
+   "relevance": 3,
+   "category": "AI agent 與 LLM 應用工具",
+   "what": "讓 AI 代理讀取小紅書、B站、YouTube 等網際網路內容的 CLI 工具",
+   "why": "讀者可讓 AI 有「眼睛」看網路，直接用於資料蒐集與決策支援",
+   "momentum": 1913.0,
+   "good": [
+    "授權 MIT",
+    "最近有更新"
+   ],
+   "warn": []
+  },
+  {
+   "repo": "opendatalab/MinerU",
+   "url": "https://github.com/opendatalab/MinerU",
+   "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+   "language": "Python",
+   "stars": 87322,
+   "stars_gained": 963,
+   "sources": [
+    "今日熱門"
+   ],
+   "forks": 7117,
+   "open_issues": 35,
+   "license": "NOASSERTION",
+   "created": "2024-02-29",
+   "pushed": "2026-12-28",
+   "archived": false,
+   "topics": [
+    "ai4science",
+    "document-analysis",
+    "docx",
+    "extract-data",
+    "layout-analysis",
+    "ocr",
+    "parser",
+    "pdf",
+    "pdf-converter",
+    "pdf-extractor-llm",
+    "pdf-extractor-pretrain",
+    "pdf-extractor-rag",
+    "pdf-parser",
+    "pptx",
+    "python",
+    "xlsx"
+   ],
+   "relevance": 3,
+   "category": "資料科學工具",
+   "what": "將 PDF 和 Office 文件轉為 LLM 可用的 Markdown 或 JSON 格式",
+   "why": "讓讀者能快速處理文件內容，進而用於 AI agent 或機器學習流程",
+   "momentum": 963.0,
+   "good": [
+    "最近有更新"
+   ],
+   "warn": [
+    "沒有標準授權條款，商用前要確認"
+   ]
+  },
+  {
+   "repo": "sergebulaev/linkedin-skills",
+   "url": "https://github.com/sergebulaev/linkedin-skills",
+   "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+   "language": "Python",
+   "stars": 8152,
+   "stars_gained": 675,
+   "sources": [
+    "今日熱門"
+   ],
+   "forks": 1159,
+   "open_issues": 26,
+   "license": "MIT",
+   "created": "2026-04-14",
+   "pushed": "2026-12-23",
+   "archived": false,
+   "topics": [
+    "agent-skill",
+    "agent-skills",
+    "ai-agents",
+    "ai-content",
+    "ai-marketing",
+    "anthropic",
+    "awesome-claude",
+    "claude-code",
+    "claude-skills",
+    "content-creation",
+    "content-engineering",
+    "linkedin",
+    "linkedin-automation",
+    "linkedin-engineering",
+    "llm-tools",
+    "openclaw-skill",
+    "personal-branding",
+    "prompt-engineering",
+    "skill-md",
+    "social-media-automation"
+   ],
+   "relevance": 3,
+   "category": "AI agent 與 LLM 應用工具",
+   "what": "用 Claude AI 自動撰寫貼文與評論，風格像個人發言。",
+   "why": "讀者可直接在終端或網頁使用，快速建立個人品牌內容。",
+   "momentum": 675.0,
+   "good": [
+    "授權 MIT",
+    "最近有更新"
+   ],
+   "warn": []
+  },
+  {
+   "repo": "google/or-tools",
+   "url": "https://github.com/google/or-tools",
+   "description": "Google's Operations Research tools:",
+   "language": "C++",
+   "stars": 16032,
+   "stars_gained": 649,
+   "sources": [
+    "今日熱門"
+   ],
+   "forks": 2762,
+   "open_issues": 171,
+   "license": "Apache-2.0",
+   "created": "2015-02-21",
+   "pushed": "2026-12-27",
+   "archived": false,
+   "topics": [
+    "combinatorial-optimization",
+    "linear-programming",
+    "operations-research",
+    "optimization",
+    "or-tools"
+   ],
+   "relevance": 2,
+   "category": "資料科學工具",
+   "what": "解決組合優化問題的開源工具套件",
+   "why": "可用於資料科學與運籌學問題，如路線規劃與資源分配",
+   "momentum": 649.0,
+   "good": [
+    "授權 Apache-2.0",
+    "最近有更新"
+   ],
+   "warn": []
+  }
+ ],
+ "others": [
+  {
+   "repo": "Thysrael/Horizon",
+   "url": "https://github.com/Thysrael/Horizon",
+   "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+   "language": "Python",
+   "stars": 21263,
+   "stars_gained": 1579,
+   "sources": [
+    "今日熱門"
+   ],
+   "forks": 2850,
+   "open_issues": 19,
+   "license": "MIT",
+   "created": "2026-02-20",
+   "pushed": "2026-12-28",
+   "archived": false,
+   "topics": [
+    "aggregator",
+    "feishu-bot",
+    "llm",
+    "mcp",
+    "news",
+    "openclaw",
+    "personal-assistant",
+    "python",
+    "webhook"
+   ],
+   "relevance": 1,
+   "category": "新聞聚合",
+   "what": "用 AI 結合新聞來源，自動產生每日新聞簡報",
+   "why": "讀者可獲取每日精選新聞，節省資訊搜尋時間",
+   "momentum": 1579.0,
+   "good": [
+    "授權 MIT",
+    "最近有更新"
+   ],
+   "warn": []
+  },
+  {
+   "repo": "HeyPuter/everything",
+   "url": "https://github.com/HeyPuter/everything",
+   "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+   "language": "JavaScript",
+   "stars": 14749,
+   "stars_gained": 1529,
+   "sources": [
+    "今日熱門"
+   ],
+   "forks": 1495,
+   "open_issues": 89,
+   "license": "MIT",
+   "created": "2026-10-13",
+   "pushed": "2026-12-18",
+   "archived": false,
+   "topics": [
+    "adobe",
+    "cad",
+    "microsoft",
+    "office",
+    "photoshop",
+    "saas",
+    "spreadsheet"
+   ],
+   "relevance": 1,
+   "category": "辦公工具",
+   "what": "提供類似 Microsoft Office 的開源替代軟體",
+   "why": "讀者可使用開源辦公工具替代商業軟體，提升使用自由度",
+   "momentum": 1529.0,
+   "good": [
+    "授權 MIT",
+    "10 天前更新"
+   ],
+   "warn": []
+  },
+  {
+   "repo": "0x0funky/agent-sprite-forge",
+   "url": "https://github.com/0x0funky/agent-sprite-forge",
+   "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+   "language": "Python",
+   "stars": 9212,
+   "stars_gained": 770,
+   "sources": [
+    "今日熱門"
+   ],
+   "forks": 829,
+   "open_issues": 25,
+   "license": "MIT",
+   "created": "2026-04-23",
+   "pushed": "2026-12-27",
+   "archived": false,
+   "topics": [
+    "agent-skills",
+    "antigravity",
+    "claude-code",
+    "codex",
+    "gemini",
+    "grok",
+    "grok-build",
+    "pixel-art",
+    "sprite-generator"
+   ],
+   "relevance": 1,
+   "category": "圖片處理",
+   "what": "根據描述生成 2D 遊戲角色與場景圖像",
+   "why": "讀者可快速獲得視覺內容，但非開發工具或 AI agent 應用",
+   "momentum": 770.0,
+   "good": [
+    "授權 MIT",
+    "最近有更新"
+   ],
+   "warn": []
+  },
+  {
+   "repo": "arezoumarita2-spec/ai-image-video-generators-no-filter",
+   "url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
+   "description": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com",
+   "language": null,
+   "stars": 3008,
+   "forks": 5,
+   "open_issues": 0,
+   "license": null,
+   "created": "2026-12-24",
+   "pushed": "2026-12-24",
+   "archived": false,
+   "topics": [
+    "ai-image-generator-free",
+    "ai-image-generator-online",
+    "ai-image-generator-pc",
+    "uncensored-ai-image-video-generator"
+   ],
+   "sources": [
+    "7 天內新建"
+   ],
+   "relevance": 1,
+   "category": "AI 圖像生成工具比較",
+   "what": "提供 AI 圖像與影片生成工具的品質與成本對比表",
+   "why": "讀者可參考工具表現與成本，選擇適合的生成服務",
+   "momentum": 752.0,
+   "good": [
+    "最近有更新"
+   ],
+   "warn": [
+    "沒有標準授權條款，商用前要確認",
+    "才建立 4 天，還沒經過時間考驗",
+    "星數很多但 fork 很少，留意刷星"
+   ]
+  },
+  {
+   "repo": "fursonek/smooth",
+   "url": "https://github.com/fursonek/smooth",
+   "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+   "language": "Rust",
+   "stars": 8947,
+   "forks": 936,
+   "open_issues": 1045,
+   "license": "GPL-3.0",
+   "created": "2026-12-24",
+   "pushed": "2026-12-26",
+   "archived": false,
+   "topics": [],
+   "sources": [
+    "7 天內新建"
+   ],
+   "relevance": 0,
+   "category": "桌面環境工具",
+   "what": "Windows 11 的任務欄替代程式，提供即時預覽與觸控操作。",
+   "why": "無關讀者關心的 AI agent、開發者工具或資料科學領域。",
+   "momentum": 2236.8,
+   "good": [
+    "授權 GPL-3.0",
+    "最近有更新"
+   ],
+   "warn": [
+    "才建立 4 天，還沒經過時間考驗"
+   ]
+  },
+  {
+   "repo": "anomalyco/bloodshot",
+   "url": "https://github.com/anomalyco/bloodshot",
+   "description": "A code-first film studio written in Blood",
+   "language": "C",
+   "stars": 4691,
+   "forks": 241,
+   "open_issues": 46,
+   "license": "MIT",
+   "created": "2026-12-25",
+   "pushed": "2026-12-28",
+   "archived": false,
+   "topics": [],
+   "sources": [
+    "7 天內新建"
+   ],
+   "relevance": 0,
+   "category": "3D 動畫製作工具",
+   "what": "用程式語言製作電影的全流程工具",
+   "why": "無關讀者關心的 AI agent 或開發者效率工具方向",
+   "momentum": 1563.7,
+   "good": [
+    "授權 MIT",
+    "最近有更新"
+   ],
+   "warn": [
+    "才建立 3 天，還沒經過時間考驗"
+   ]
+  },
+  {
+   "repo": "ThornMinister31/Lossless-Scaling-Desktop",
+   "url": "https://github.com/ThornMinister31/Lossless-Scaling-Desktop",
+   "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+   "language": "HTML",
+   "stars": 1644,
+   "forks": 1,
+   "open_issues": 0,
+   "license": null,
+   "created": "2026-12-26",
+   "pushed": "2026-12-26",
+   "archived": false,
+   "topics": [
+    "lossless-scal-download",
+    "lossless-scaling-3-dlss4-unl-2026",
+    "lossless-scaling-git-version",
+    "lossless-scaling-patched"
+   ],
+   "sources": [
+    "7 天內新建"
+   ],
+   "relevance": 0,
+   "category": "影像處理工具",
+   "what": "用於無品質損失縮放圖片與影片的工具",
+   "why": "無關讀者關心的 AI agent、開發者效率或資料科學方向",
+   "momentum": 822.0,
+   "good": [
+    "最近有更新"
+   ],
+   "warn": [
+    "沒有標準授權條款，商用前要確認",
+    "才建立 2 天，還沒經過時間考驗",
+    "星數很多但 fork 很少，留意刷星"
+   ]
+  },
+  {
+   "repo": "everettjf/PocketNT",
+   "url": "https://github.com/everettjf/PocketNT",
+   "description": "A user-mode NT kernel that runs Windows on ARM64 programs natively on Android: no VM, no translation, no JIT.",
+   "language": "C++",
+   "stars": 1329,
+   "forks": 92,
+   "open_issues": 93,
+   "license": "GPL-3.0",
+   "created": "2026-12-26",
+   "pushed": "2026-12-28",
+   "archived": false,
+   "topics": [
+    "android",
+    "arm64",
+    "compatibility-layer",
+    "nt-kernel",
+    "windows-on-arm"
+   ],
+   "sources": [
+    "7 天內新建"
+   ],
+   "relevance": 0,
+   "category": "系統運行環境",
+   "what": "讓 Windows 程式於 Android 上原生運行",
+   "why": "無關讀者關心的 AI agent、開發者工具或資料科學領域",
+   "momentum": 664.5,
+   "good": [
+    "授權 GPL-3.0",
+    "最近有更新"
+   ],
+   "warn": [
+    "才建立 2 天，還沒經過時間考驗"
+   ]
+  }
+ ]
+}
