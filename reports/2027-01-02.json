@@ -1,0 +1,433 @@
+{
+ "date": "2027-01-02",
+ "llm": "ollama/qwen3:4b-instruct",
+ "n_candidates": 65,
+ "errors": [],
+ "picks": [
+  {
+   "repo": "anomalyco/bleed",
+   "url": "https://github.com/anomalyco/bleed",
+   "description": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+   "language": null,
+   "stars": 2148,
+   "forks": 121,
+   "open_issues": 21,
+   "license": "MIT",
+   "created": "2026-12-29",
+   "pushed": "2027-01-02",
+   "archived": false,
+   "topics": [
+    "blood",
+    "design-tool",
+    "graphics-editor",
+    "local-first",
+    "mcp",
+    "photo-editor",
+    "webassembly",
+    "webgpu"
+   ],
+   "sources": [
+    "7 天內新建"
+   ],
+   "relevance": 2,
+   "category": "設計工具",
+   "what": "瀏覽器內建的設計與圖形編輯工具，支援布局、照片處理和程式碼。",
+   "why": "讀者可於瀏覽器直接使用，無需帳號，適合快速原型設計與創作。",
+   "momentum": 537.0,
+   "good": [
+    "授權 MIT",
+    "最近有更新"
+   ],
+   "warn": [
+    "才建立 4 天，還沒經過時間考驗"
+   ]
+  }
+ ],
+ "others": [
+  {
+   "repo": "physicsdolphin/nv-uefi-unlocker",
+   "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+   "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+   "language": "Rust",
+   "stars": 9771,
+   "stars_gained": 1564,
+   "sources": [
+    "今日熱門"
+   ],
+   "forks": 656,
+   "open_issues": 117,
+   "license": "GPL-2.0",
+   "created": "2026-10-26",
+   "pushed": "2027-01-01",
+   "archived": false,
+   "topics": [
+    "ad10x",
+    "ada",
+    "ampere",
+    "ga10x",
+    "gpc",
+    "gpu-unlock",
+    "linux",
+    "nv-uefi-unlocker",
+    "nvidia-gpu",
+    "rebar",
+    "tensor",
+    "tpc",
+    "tu10x",
+    "tu11x",
+    "turing",
+    "uefi",
+    "uefi-boot",
+    "windows"
+   ],
+   "relevance": 1,
+   "category": "GPU 效能工具",
+   "what": "在啟動時解除 NVIDIA 显卡的性能限制，提升 Tensor 計算能力",
+   "why": "雖可提升 AI 推理效能，但非直接 AI agent 或開發工具，且需物理操作，對一般開發者使用不便",
+   "momentum": 1564.0,
+   "good": [
+    "授權 GPL-2.0",
+    "最近有更新"
+   ],
+   "warn": []
+  },
+  {
+   "repo": "soxoj/maigret",
+   "url": "https://github.com/soxoj/maigret",
+   "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+   "language": "Python",
+   "stars": 43835,
+   "stars_gained": 684,
+   "sources": [
+    "今日熱門"
+   ],
+   "forks": 3632,
+   "open_issues": 81,
+   "license": "MIT",
+   "created": "2020-06-27",
+   "pushed": "2027-01-01",
+   "archived": false,
+   "topics": [
+    "cli",
+    "cybersecurity",
+    "identification",
+    "information-gathering",
+    "infosec",
+    "investigation",
+    "open-source",
+    "osint",
+    "osint-framework",
+    "osint-python",
+    "pentesting",
+    "python",
+    "python3",
+    "reconnaissance",
+    "redteam",
+    "scraping",
+    "sherlock",
+    "social-network",
+    "socmint",
+    "username"
+   ],
+   "relevance": 1,
+   "category": "資訊蒐集",
+   "what": "由使用者名稱蒐集網路上的個人資訊",
+   "why": "可幫助快速掌握網路上的公開資訊，但非AI agent或開發效率工具",
+   "momentum": 684.0,
+   "good": [
+    "授權 MIT",
+    "最近有更新"
+   ],
+   "warn": []
+  },
+  {
+   "repo": "yasirnoori/unslop-dashboard",
+   "url": "https://github.com/yasirnoori/unslop-dashboard",
+   "description": "A Claude skill that turns a vibecoded dashboard into one that looks designed.",
+   "language": "CSS",
+   "stars": 1254,
+   "forks": 69,
+   "open_issues": 0,
+   "license": "MIT",
+   "created": "2026-12-31",
+   "pushed": "2026-12-31",
+   "archived": false,
+   "topics": [],
+   "sources": [
+    "7 天內新建"
+   ],
+   "relevance": 1,
+   "category": "AI 能力擴展",
+   "what": "將設計過的介面用 AI 重設計，讓外觀更專業。",
+   "why": "讀者若關心 AI 與介面設計，可試用此技能提升 UI 視覺品質。",
+   "momentum": 627.0,
+   "good": [
+    "授權 MIT",
+    "最近有更新"
+   ],
+   "warn": [
+    "才建立 2 天，還沒經過時間考驗"
+   ]
+  },
+  {
+   "repo": "colombo-77/Trapman",
+   "url": "https://github.com/colombo-77/Trapman",
+   "description": "Endless honeypot maze for AI attack agents",
+   "language": "JavaScript",
+   "stars": 2537,
+   "forks": 349,
+   "open_issues": 43,
+   "license": "Apache-2.0",
+   "created": "2026-12-28",
+   "pushed": "2027-01-01",
+   "archived": false,
+   "topics": [
+    "ai-agents",
+    "ai-security",
+    "cyber-deception",
+    "cybersecurity",
+    "deception",
+    "honeynet",
+    "honeypot",
+    "nodejs",
+    "tarpit",
+    "threat-intelligence"
+   ],
+   "sources": [
+    "7 天內新建"
+   ],
+   "relevance": 1,
+   "category": "AI 安全工具",
+   "what": "一個讓 AI 攻擊者陷入無盡迷宮的虛假網路環境",
+   "why": "幫助研究 AI 在惡意行為中的反應，對 AI 安全有參考價值",
+   "momentum": 507.4,
+   "good": [
+    "授權 Apache-2.0",
+    "最近有更新"
+   ],
+   "warn": [
+    "才建立 5 天，還沒經過時間考驗"
+   ]
+  },
+  {
+   "repo": "Momentumicompact/Lossless-Scaling-Desktop",
+   "url": "https://github.com/Momentumicompact/Lossless-Scaling-Desktop",
+   "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+   "language": "HTML",
+   "stars": 1150,
+   "forks": 0,
+   "open_issues": 0,
+   "license": null,
+   "created": "2027-01-01",
+   "pushed": "2027-01-01",
+   "archived": false,
+   "topics": [
+    "lossless-scal-download",
+    "lossless-scaling-3-dlss4-unl-2026",
+    "lossless-scaling-git-version",
+    "lossless-scaling-patched"
+   ],
+   "sources": [
+    "7 天內新建"
+   ],
+   "relevance": 0,
+   "category": "影像處理軟體",
+   "what": "無損縮放圖片與影片的桌面應用程式",
+   "why": "無關讀者關心的 AI agent、開發者工具或資料科學方向",
+   "momentum": 1150.0,
+   "good": [
+    "最近有更新"
+   ],
+   "warn": [
+    "沒有標準授權條款，商用前要確認",
+    "才建立 1 天，還沒經過時間考驗",
+    "星數很多但 fork 很少，留意刷星"
+   ]
+  },
+  {
+   "repo": "zhinea/tinydroid",
+   "url": "https://github.com/zhinea/tinydroid",
+   "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+   "language": "Rust",
+   "stars": 5501,
+   "forks": 562,
+   "open_issues": 134,
+   "license": "NOASSERTION",
+   "created": "2026-12-28",
+   "pushed": "2027-01-02",
+   "archived": false,
+   "topics": [
+    "adb",
+    "android",
+    "android-emulator",
+    "arm64",
+    "emulator",
+    "jit",
+    "lightweight",
+    "low-memory",
+    "rust",
+    "webassembly"
+   ],
+   "sources": [
+    "7 天內新建"
+   ],
+   "relevance": 0,
+   "category": "Android 模擬器",
+   "what": "在瀏覽器或電腦上以輕量方式運行 Android 11 應用程式",
+   "why": "無關讀者關心的 AI agent、開發者效率或資料科學領域",
+   "momentum": 1100.2,
+   "good": [
+    "最近有更新"
+   ],
+   "warn": [
+    "沒有標準授權條款，商用前要確認",
+    "才建立 5 天，還沒經過時間考驗"
+   ]
+  },
+  {
+   "repo": "achimala/superdream",
+   "url": "https://github.com/achimala/superdream",
+   "description": "An iOS emulator that gives classic games modern graphics.",
+   "language": "Swift",
+   "stars": 898,
+   "forks": 229,
+   "open_issues": 61,
+   "license": "NOASSERTION",
+   "created": "2027-01-01",
+   "pushed": "2027-01-02",
+   "archived": false,
+   "topics": [],
+   "sources": [
+    "7 天內新建"
+   ],
+   "relevance": 0,
+   "category": "遊戲模擬器",
+   "what": "在 iPhone 上模擬經典遊戲並提供現代化圖形。",
+   "why": "與讀者關心的 AI agent、開發者工具或資料科學無關。",
+   "momentum": 898.0,
+   "good": [
+    "最近有更新"
+   ],
+   "warn": [
+    "沒有標準授權條款，商用前要確認",
+    "才建立 1 天，還沒經過時間考驗"
+   ]
+  },
+  {
+   "repo": "koalabrezo/ValEngine",
+   "url": "https://github.com/koalabrezo/ValEngine",
+   "description": "Free, open-source, fan-made VALORANT trainer with its own engine.",
+   "language": "C++",
+   "stars": 811,
+   "forks": 239,
+   "open_issues": 43,
+   "license": "GPL-3.0",
+   "created": "2027-01-01",
+   "pushed": "2027-01-02",
+   "archived": false,
+   "topics": [],
+   "sources": [
+    "7 天內新建"
+   ],
+   "relevance": 0,
+   "category": "遊戲輔助工具",
+   "what": "提供 VALORANT 遊戲內的瞄準與皮膚訓練功能",
+   "why": "無關讀者關心的 AI agent、開發者工具或資料科學方向",
+   "momentum": 811.0,
+   "good": [
+    "授權 GPL-3.0",
+    "最近有更新"
+   ],
+   "warn": [
+    "才建立 1 天，還沒經過時間考驗"
+   ]
+  },
+  {
+   "repo": "constantterm/gln",
+   "url": "https://github.com/constantterm/gln",
+   "description": "",
+   "language": "Lean",
+   "stars": 3154,
+   "forks": 659,
+   "open_issues": 281,
+   "license": "Apache-2.0",
+   "created": "2026-12-29",
+   "pushed": "2026-12-29",
+   "archived": false,
+   "topics": [],
+   "sources": [
+    "7 天內新建"
+   ],
+   "relevance": 0,
+   "category": "數學證明工具",
+   "what": "用 Lean 語言寫數學證明與理論研究",
+   "why": "與開發者效率或 AI agent 無關，不適用於讀者關心方向",
+   "momentum": 788.5,
+   "good": [
+    "授權 Apache-2.0",
+    "最近有更新"
+   ],
+   "warn": [
+    "才建立 4 天，還沒經過時間考驗"
+   ]
+  },
+  {
+   "repo": "NarYuki/Droidmony",
+   "url": "https://github.com/NarYuki/Droidmony",
+   "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+   "language": "Kotlin",
+   "stars": 3663,
+   "forks": 340,
+   "open_issues": 142,
+   "license": "AGPL-3.0",
+   "created": "2026-12-28",
+   "pushed": "2027-01-01",
+   "archived": false,
+   "topics": [],
+   "sources": [
+    "7 天內新建"
+   ],
+   "relevance": 0,
+   "category": "系統運行環境",
+   "what": "讓 HarmonyOS 在 Android 電腦上運行，無需 root 或虛擬機",
+   "why": "無關讀者關心的 AI agent、開發者工具或資料科學領域",
+   "momentum": 732.6,
+   "good": [
+    "授權 AGPL-3.0",
+    "最近有更新"
+   ],
+   "warn": [
+    "才建立 5 天，還沒經過時間考驗"
+   ]
+  },
+  {
+   "repo": "mino-minomushi/NatuPy",
+   "url": "https://github.com/mino-minomushi/NatuPy",
+   "description": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
+   "language": "Python",
+   "stars": 2579,
+   "forks": 250,
+   "open_issues": 2,
+   "license": "MIT",
+   "created": "2026-12-29",
+   "pushed": "2027-01-01",
+   "archived": false,
+   "topics": [],
+   "sources": [
+    "7 天內新建"
+   ],
+   "relevance": 0,
+   "category": "3D 動畫模擬",
+   "what": "用 Python 模擬乳房在運動中的形變",
+   "why": "與讀者關心的 AI agent、開發者工具或資料科學無關",
+   "momentum": 644.8,
+   "good": [
+    "授權 MIT",
+    "最近有更新"
+   ],
+   "warn": [
+    "才建立 4 天，還沒經過時間考驗"
+   ]
+  }
+ ]
+}
